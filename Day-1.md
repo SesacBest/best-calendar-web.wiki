@@ -1,4 +1,4 @@
-# Daily Scrum
+# 2/20 Daily Scrum
 
 ## 경식
 - 어제 한 일
