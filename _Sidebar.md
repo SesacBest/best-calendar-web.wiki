@@ -5,7 +5,7 @@
 
 <h3>📢 그라운드 룰</h3>
   <ul type="square">
-    <li><a href="" target="_blank">규칙</a></li>
+    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/%EA%B7%9C%EC%B9%99" target="_blank">규칙</a></li>
   </ul>
 
 <h3>👨‍💻 컨벤션</h3>
