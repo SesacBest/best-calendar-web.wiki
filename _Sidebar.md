@@ -11,23 +11,22 @@
     <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/그라운드-룰#규칙" target="_blank">규칙</a></li>
   </ul>
 
-<h3>👨‍💻 컨벤션들</h3>
+<h3>👨‍💻 컨벤션</h3>
   <ul type="square">
     <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98%EB%93%A4#git-convention" target="_blank">Git Convention</a></li>
-    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98%EB%93%A4#android-convention" target="_blank">Android Convention</a></li>
   </ul>
 
 <h3>📅 데일리 스크럼</h3>
   <ul type="square">
     <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-1">Day 1</a></li>
     <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-2">Day 2</a></li>
-    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-3">Day3</a></li>
-    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-4">Day4</a></li>
-    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-5">Day5</a></li>
-    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-6">Day6</a></li>
-    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-7">Day7</a></li>
-    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-8">Day8</a></li>
-    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-9">Day9</a></li>
-    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-10">Day10</a></li>
-    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-11">Day11</a></li>
+    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-3">Day 3</a></li>
+    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-4">Day 4</a></li>
+    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-5">Day 5</a></li>
+    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-6">Day 6</a></li>
+    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-7">Day 7</a></li>
+    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-8">Day 8</a></li>
+    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-9">Day 9</a></li>
+    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-10">Day 10</a></li>
+    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-11">Day 11</a></li>
   </ul>
