@@ -20,10 +20,4 @@
 <h3>📅 데일리 스크럼</h3>
   <ul type="square">
     <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-1">Day1</a></li>
-    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/Week2">Week2</a></li>
-    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/Week3">Week3</a></li>
-    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/Week4">Week4</a></li>
-    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/Week5">Week5</a></li>
-    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/Week6">Week6</a></li>
-    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/Week7">Week7</a></li>
   </ul>
