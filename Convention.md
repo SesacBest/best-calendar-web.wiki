@@ -33,3 +33,25 @@ ex. [BE] 백엔드 환경 설정
 - 브랜치 이름 : feature/[issueid]-[be or fe]-기능 또는 페이지 (영어로)
 
 ex. feature/BCW-1-be-login-api
+
+---
+
+## 코딩 규칙
+
+- 클래스명
+
+  - 파스칼케이스
+
+    - ex. RequestDto
+
+- 변수명
+
+  - 카멜케이스 (줄임말X)
+
+    - ex. loginButton
+
+- 메소드명
+
+  - 카멜케이스 (줄임말X)
+
+    - ex. loginById
