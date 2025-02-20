@@ -8,13 +8,13 @@
 
   - ex. - 로그인 기능 추가했음
 
-  - PR 후 Squash and merge 시 새로운 커밋 생성
+- PR 후 Squash and merge 시 새로운 커밋 생성
 
-    - PR의 제목 => 여러 개 commit이 병합되어 새로 생성된 commit message의 제목
+  - PR의 제목 => 여러 개 commit이 병합되어 새로 생성된 commit message의 제목
 
-    - commit message의 제목 =>  PR된 commit의 내용이 되므로 최대한 자세히 작성하기
+  - commit message의 제목 =>  PR된 commit의 내용이 되므로 최대한 자세히 작성하기
 
-      - PR 제목 = 지라의 이슈 이름
+    - PR 제목 = 지라의 이슈 이름
 
         - ex. BCW-2 백엔드 환경 설정
 
