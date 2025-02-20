@@ -13,7 +13,7 @@
 
 <h3>👨‍💻 컨벤션</h3>
   <ul type="square">
-    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98%EB%93%A4#git-convention" target="_blank">Git Convention</a></li>
+    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Convention" target="_blank">Convention</a></li>
   </ul>
 
 <h3>📅 데일리 스크럼</h3>
