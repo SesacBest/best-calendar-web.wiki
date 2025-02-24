@@ -1,7 +1,16 @@
-# Daily Scrum
+# 2/24 Daily Scrum
 
 ## 경식
+- 어제 한 일
+  - route 설정하기
+    - landing 과 main page route 설정하기
+  - 랜딩 페이지 만들기
+  - 회원가입으로 이동 구현
+  - 로그인으로 이동 구현 
+  - axios 인스턴스 생성 + 환경변수 활용
 
+- 오늘 할 일
+  - 회원가입 UI 만들기
 
 ## 경훈
 
