@@ -22,6 +22,16 @@
 ## 경훈
 
 ## 재훈
+- 어제 한 일
+  - BE에서 공통적으로 사용할 API response 형식, Spring Security 설정, 예외 처리 작성
+  - User entity에 대한 DTO, Controller, Service, Repository 작성
+  - 회원 가입 API 작성
+
+- 오늘 할 일
+  - 이메일 중복 체크 API 작성
+  - 회원 가입 API 관련 불필요한 코드 삭제
+  - API 연결 주소를 명세서에 맞게 변경
+  - 추후 FE 구현에 쓰일 예정인 달력 library 추가 조사
 
 ## 여원
 - 어제 한 일
