@@ -18,6 +18,10 @@
 
 
 ## 재훈
+- 오늘 할 일
+  - BE에서 공통적으로 사용할 API response 형식, Spring Security 설정, 예외 처리 작성
+  - User entity에 대한 DTO, Controller, Service, Repository 작성
+  - 회원 가입 API 작성
 
 ## 여원
 - 오늘 할 일
